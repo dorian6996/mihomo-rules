@@ -308,6 +308,7 @@ payload:
   - +.airbrake.io
   - +.aircanada.com
   - +.akc.org
+  - +.akkadia.org
   - +.alberta.ca
   - +.algolia.com
   - +.all3dp.com
@@ -335,6 +336,7 @@ payload:
   - +.arinet.com
   - +.arm.com
   - +.att.com
+  - +.aukro.cz
   - +.av-connection.com
   - +.aws.tcljd.com
   - +.awswaf.com
@@ -392,6 +394,7 @@ payload:
   - +.camunda.io
   - +.contabo.com
   - +.cookielaw.org
+  - +.coolserver-coolleo.com
   - +.copernicus.eu
   - +.corsair.com
   - +.keyword:coursera
@@ -435,6 +438,7 @@ payload:
   - +.doom9.org
   - +.download.screamingfrog.co.uk
   - +.downloads.ultraedit.com
+  - +.drivesaversdatarecovery.com
   - +.ducati.com
   - +.keyword:dyson.
   - +.easydmarc.com
@@ -449,6 +453,7 @@ payload:
   - +.element14.com
   - +.elevenforum.com
   - +.elevenlabs.io
+  - +.embedded.com
   - +.eneba.com
   - +.engagor.com
   - +.entrust.com
@@ -791,6 +796,7 @@ payload:
   - +.ringostat.com
   - +.roborock.com
   - +.rockthejvm.com
+  - +.rose-hulman.edu
   - +.ruckuswireless.com
   - +.samsclub.com
   - +.keyword:salesforce
@@ -805,6 +811,7 @@ payload:
   - +.securitytrails.com
   - +.segger.com
   - +.seekvectorlogo.net
+  - +.selinc.com
   - +.semrush.com
   - +.sentry.io
   - +.senukai.lt
@@ -845,6 +852,7 @@ payload:
   - +.sonatype.com
   - +.sophos.com
   - +.softpedia.com
+  - +.sonymobile.com
   - +.keyword:spiceworks
   - +.spitfireaudio.com
   - +.splunk.com

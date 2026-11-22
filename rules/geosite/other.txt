@@ -307,6 +307,7 @@ ahrefs.com
 airbrake.io
 aircanada.com
 akc.org
+akkadia.org
 alberta.ca
 algolia.com
 all3dp.com
@@ -334,6 +335,7 @@ arduino.cc
 arinet.com
 arm.com
 att.com
+aukro.cz
 av-connection.com
 aws.tcljd.com
 awswaf.com
@@ -391,6 +393,7 @@ comfyui-wiki.com
 camunda.io
 contabo.com
 cookielaw.org
+coolserver-coolleo.com
 copernicus.eu
 corsair.com
 keyword:coursera
@@ -434,6 +437,7 @@ doma.xyz
 doom9.org
 download.screamingfrog.co.uk
 downloads.ultraedit.com
+drivesaversdatarecovery.com
 ducati.com
 keyword:dyson.
 easydmarc.com
@@ -448,6 +452,7 @@ elgiganten.se
 element14.com
 elevenforum.com
 elevenlabs.io
+embedded.com
 eneba.com
 engagor.com
 entrust.com
@@ -790,6 +795,7 @@ ribbonsoft.com
 ringostat.com
 roborock.com
 rockthejvm.com
+rose-hulman.edu
 ruckuswireless.com
 samsclub.com
 keyword:salesforce
@@ -804,6 +810,7 @@ sdxcentral.com
 securitytrails.com
 segger.com
 seekvectorlogo.net
+selinc.com
 semrush.com
 sentry.io
 senukai.lt
@@ -844,6 +851,7 @@ sonara.ai
 sonatype.com
 sophos.com
 softpedia.com
+sonymobile.com
 keyword:spiceworks
 spitfireaudio.com
 splunk.com
