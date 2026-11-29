@@ -201,6 +201,7 @@ payload:
   - +.pandasecurity.com
   - +.prowlarr.com
   - +.romantelychko.com
+  - +.seagate.com
   - +.shop.paragon-software.com
   - +.snort.org
   - +.soft.rapoo.com
@@ -338,6 +339,7 @@ payload:
   - +.att.com
   - +.aukro.cz
   - +.av-connection.com
+  - +.avid.com
   - +.aws.tcljd.com
   - +.awswaf.com
   - +.backend-v2.crixet.com
@@ -391,6 +393,7 @@ payload:
   - +.colamco.com
   - +.comazo.de
   - +.comfyui-wiki.com
+  - +.completeaccess.audio
   - +.camunda.io
   - +.contabo.com
   - +.cookielaw.org
@@ -495,6 +498,7 @@ payload:
   - +.foundrydigital.com
   - +.foxnews.com
   - +.keyword:framer
+  - +.freediscussions.com
   - +.freeimages.com
   - +.freemyip.com
   - +.futurelearn.com
@@ -837,6 +841,7 @@ payload:
   - +.sky.com
   - +.skycdp.com
   - +.skyshowtime.com
+  - +.slatedigital.com
   - +.slideshare.net
   - +.keyword:smartbear
   - +.smartdeploy.com

@@ -200,6 +200,7 @@ oraclecloud.com
 pandasecurity.com
 prowlarr.com
 romantelychko.com
+seagate.com
 shop.paragon-software.com
 snort.org
 soft.rapoo.com
@@ -337,6 +338,7 @@ arm.com
 att.com
 aukro.cz
 av-connection.com
+avid.com
 aws.tcljd.com
 awswaf.com
 backend-v2.crixet.com
@@ -390,6 +392,7 @@ coinpayments.net
 colamco.com
 comazo.de
 comfyui-wiki.com
+completeaccess.audio
 camunda.io
 contabo.com
 cookielaw.org
@@ -494,6 +497,7 @@ fotoforensics.com
 foundrydigital.com
 foxnews.com
 keyword:framer
+freediscussions.com
 freeimages.com
 freemyip.com
 futurelearn.com
@@ -836,6 +840,7 @@ sketchup.com
 sky.com
 skycdp.com
 skyshowtime.com
+slatedigital.com
 slideshare.net
 keyword:smartbear
 smartdeploy.com
