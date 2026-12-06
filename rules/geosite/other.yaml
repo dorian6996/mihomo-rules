@@ -364,6 +364,7 @@ payload:
   - +.btod.com
   - +.buf.build
   - +.builds.parsec.app
+  - +.cadence.com
   - +.keyword:capcut
   - +.cambiumnetworks.com
   - +.canva.dev
@@ -437,6 +438,7 @@ payload:
   - +.dochub.com
   - +.docs.rw
   - +.keyword:document360.
+  - +.dolby.com
   - +.doma.xyz
   - +.doom9.org
   - +.download.screamingfrog.co.uk
@@ -460,6 +462,7 @@ payload:
   - +.eneba.com
   - +.engagor.com
   - +.entrust.com
+  - +.keyword:espares.
   - +.etsy.com
   - +.everand.com
   - +.expandrive.com
@@ -674,6 +677,7 @@ payload:
   - +.nexusmods.com
   - +.nfl.com
   - +.ni.com
+  - +.niceincontact.com
   - +.keyword:nike.
   - +.nitropay.com
   - +.nitropdf.com

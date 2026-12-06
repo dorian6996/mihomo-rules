@@ -363,6 +363,7 @@ broncosportforum.com
 btod.com
 buf.build
 builds.parsec.app
+cadence.com
 keyword:capcut
 cambiumnetworks.com
 canva.dev
@@ -436,6 +437,7 @@ dnb.com
 dochub.com
 docs.rw
 keyword:document360.
+dolby.com
 doma.xyz
 doom9.org
 download.screamingfrog.co.uk
@@ -459,6 +461,7 @@ embedded.com
 eneba.com
 engagor.com
 entrust.com
+keyword:espares.
 etsy.com
 everand.com
 expandrive.com
@@ -673,6 +676,7 @@ nexus-cdn.com
 nexusmods.com
 nfl.com
 ni.com
+niceincontact.com
 keyword:nike.
 nitropay.com
 nitropdf.com
