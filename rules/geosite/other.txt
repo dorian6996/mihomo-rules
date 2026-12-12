@@ -291,6 +291,7 @@ hentaiverse.org
 philiascans.org
 fapello.com
 2407.pl
+3parug.com
 6pm.com
 8chan.moe
 abercrombie.com
@@ -379,6 +380,7 @@ chainreactioncycles.com
 chaos.com
 chatfuel.com
 chevrolet.com
+chipestimate.com
 cisecurity.org
 citrix.com
 clevelandclinic.org
@@ -714,6 +716,7 @@ owlto.finance
 paddle.com
 padi.com
 pages.dev
+paramountplus.com
 paraswap.io
 keyword:parallels
 parts-express.com
@@ -758,6 +761,7 @@ keyword:porsche
 posteo.de
 posthog.com
 keyword:potterybarn
+pplusstatic.com
 premierleague.com
 prh.com
 primark.com
@@ -833,6 +837,7 @@ sfdcopens.com
 shiksha.com
 shiksha.ws
 shouldianswer.net
+showtime.com
 sigsauer.com
 siemens.com
 keyword:simkl.
@@ -843,7 +848,6 @@ sites.fastspring.com
 sketchup.com
 sky.com
 skycdp.com
-skyshowtime.com
 slatedigital.com
 slideshare.net
 keyword:smartbear
