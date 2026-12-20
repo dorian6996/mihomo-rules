@@ -291,6 +291,7 @@ hentaiverse.org
 philiascans.org
 fapello.com
 2407.pl
+2mdn.net
 3parug.com
 6pm.com
 8chan.moe
@@ -301,6 +302,7 @@ adam-audio.com
 adidas.com
 admitad.com
 adn.harmanpro.com
+adtran.com
 affinity.studio
 afp.com
 aftermarket.schaeffler.com
@@ -479,6 +481,7 @@ fex.net
 fextralife.com
 fiercepc.co.uk
 figshare.com
+filehippo.com
 files.com
 findagrave.com
 first-root.com
@@ -680,6 +683,7 @@ nfl.com
 ni.com
 niceincontact.com
 keyword:nike.
+ninjaone.com
 nitropay.com
 nitropdf.com
 nordaccount.com
@@ -818,6 +822,7 @@ scam-detector.com
 schenker-tech.de
 schneider-electric.com
 scribd.com
+sdk-man.com
 sdxcentral.com
 securitytrails.com
 segger.com
@@ -990,6 +995,7 @@ wpengine.com
 wunderground.com
 xda-developers.com
 xdaforums.com
+xenserver.com
 xfantazy.com
 xiaomi.eu
 xmg.gg
@@ -1002,7 +1008,9 @@ zapier.com
 zbigz.com
 zedge.net
 zendesk.com
+zmtcdn.com
 zoho.com
+zomato.com
 zoosk.com
 37signals.com
 aave.com

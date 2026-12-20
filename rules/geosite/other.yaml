@@ -292,6 +292,7 @@ payload:
   - +.philiascans.org
   - +.fapello.com
   - +.2407.pl
+  - +.2mdn.net
   - +.3parug.com
   - +.6pm.com
   - +.8chan.moe
@@ -302,6 +303,7 @@ payload:
   - +.adidas.com
   - +.admitad.com
   - +.adn.harmanpro.com
+  - +.adtran.com
   - +.affinity.studio
   - +.afp.com
   - +.aftermarket.schaeffler.com
@@ -480,6 +482,7 @@ payload:
   - +.fextralife.com
   - +.fiercepc.co.uk
   - +.figshare.com
+  - +.filehippo.com
   - +.files.com
   - +.findagrave.com
   - +.first-root.com
@@ -681,6 +684,7 @@ payload:
   - +.ni.com
   - +.niceincontact.com
   - +.keyword:nike.
+  - +.ninjaone.com
   - +.nitropay.com
   - +.nitropdf.com
   - +.nordaccount.com
@@ -819,6 +823,7 @@ payload:
   - +.schenker-tech.de
   - +.schneider-electric.com
   - +.scribd.com
+  - +.sdk-man.com
   - +.sdxcentral.com
   - +.securitytrails.com
   - +.segger.com
@@ -991,6 +996,7 @@ payload:
   - +.wunderground.com
   - +.xda-developers.com
   - +.xdaforums.com
+  - +.xenserver.com
   - +.xfantazy.com
   - +.xiaomi.eu
   - +.xmg.gg
@@ -1003,7 +1009,9 @@ payload:
   - +.zbigz.com
   - +.zedge.net
   - +.zendesk.com
+  - +.zmtcdn.com
   - +.zoho.com
+  - +.zomato.com
   - +.zoosk.com
   - +.37signals.com
   - +.aave.com
