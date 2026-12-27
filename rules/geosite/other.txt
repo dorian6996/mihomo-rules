@@ -352,6 +352,8 @@ beacon3d.com
 bell-sw.com
 keyword:bestbuy
 bitnami.com
+bizj.us
+bizjournals.com
 blackfriday.com
 bleepingcomputer.com
 blocklayer.com
@@ -466,6 +468,7 @@ eneba.com
 engagor.com
 entrust.com
 keyword:espares.
+ethyca.com
 etsy.com
 everand.com
 expandrive.com
@@ -567,6 +570,7 @@ intelx.io
 keyword:intercom
 intuit.com
 intuitibits.com
+ioactive.com
 ionicframework.com
 ionos.com
 ipdata.co
@@ -677,6 +681,7 @@ neuesbad.de
 new.abb.com
 newark.com
 nexar.com
+nextdoor.com
 nexus-cdn.com
 nexusmods.com
 nfl.com
@@ -733,6 +738,7 @@ paywithmoon.com
 pbteen.com
 keyword:pcbway.
 pcmag.com
+pdfexpert.com
 pdq.com
 pearsonvue.com
 penguin.com
@@ -747,6 +753,7 @@ pexels.com
 philscomputerlab.com
 phishtank.com
 phoenixcontact.com
+piano.io
 picoxr.com
 pingdom.com
 pitch.com
@@ -921,6 +928,7 @@ thinkpads.com
 thomas-krenn.com
 ti.com
 tidal.com
+tidio.co
 keyword:timberland
 time.com
 tommy.com
